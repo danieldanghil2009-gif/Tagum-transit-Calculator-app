@@ -1,0 +1,7 @@
+{
+  "name": "Tagum Fare Guide",
+  "description": "A mobile-friendly transportation fare calculator and overcharge checker for passengers and students traveling within Tagum City, Davao del Norte.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

@@ -1,0 +1,562 @@
+[
+  {
+    "routeId": "TAG-M-001",
+    "origin": "Tagum City Hall",
+    "destination": "Gaisano Grand Mall",
+    "transportation": "motorcycle",
+    "regularFare": 30,
+    "studentFare": 24,
+    "estimatedTimeMin": 10,
+    "estimatedTimeMax": 15,
+    "distanceKm": 5.0,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 30,
+      "tricycle": 20
+    },
+    "verified": false,
+    "source": "Sample Data",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-T-001",
+    "origin": "Tagum City Hall",
+    "destination": "Gaisano Grand Mall",
+    "transportation": "tricycle",
+    "regularFare": 25,
+    "studentFare": 20,
+    "estimatedTimeMin": 15,
+    "estimatedTimeMax": 20,
+    "distanceKm": 5.0,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 30,
+      "tricycle": 20
+    },
+    "verified": false,
+    "source": "Sample Data",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-M-002",
+    "origin": "Tagum Overland Transport Integrated Terminal (TOTIT)",
+    "destination": "Tagum Public Market & Terminal",
+    "transportation": "motorcycle",
+    "regularFare": 35,
+    "studentFare": 28,
+    "estimatedTimeMin": 8,
+    "estimatedTimeMax": 12,
+    "distanceKm": 3.5,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 35,
+      "tricycle": 20
+    },
+    "verified": false,
+    "source": "Field Survey",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-T-002",
+    "origin": "Tagum Overland Transport Integrated Terminal (TOTIT)",
+    "destination": "Tagum Public Market & Terminal",
+    "transportation": "tricycle",
+    "regularFare": 25,
+    "studentFare": 20,
+    "estimatedTimeMin": 12,
+    "estimatedTimeMax": 16,
+    "distanceKm": 3.5,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 35,
+      "tricycle": 20
+    },
+    "verified": true,
+    "source": "Tagum Commuter Matrix",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-M-003",
+    "origin": "Tagum Public Market & Terminal",
+    "destination": "University of Mindanao - Tagum College (UM)",
+    "transportation": "motorcycle",
+    "regularFare": 30,
+    "studentFare": 24,
+    "estimatedTimeMin": 7,
+    "estimatedTimeMax": 10,
+    "distanceKm": 2.0,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 25,
+      "tricycle": 15
+    },
+    "verified": false,
+    "source": "Field Survey",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-T-003",
+    "origin": "Tagum Public Market & Terminal",
+    "destination": "University of Mindanao - Tagum College (UM)",
+    "transportation": "tricycle",
+    "regularFare": 20,
+    "studentFare": 16,
+    "estimatedTimeMin": 10,
+    "estimatedTimeMax": 15,
+    "distanceKm": 2.0,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 25,
+      "tricycle": 15
+    },
+    "verified": true,
+    "source": "Student Commuter Association",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-M-004",
+    "origin": "Tagum Overland Transport Integrated Terminal (TOTIT)",
+    "destination": "University of Mindanao - Tagum College (UM)",
+    "transportation": "motorcycle",
+    "regularFare": 40,
+    "studentFare": 32,
+    "estimatedTimeMin": 10,
+    "estimatedTimeMax": 14,
+    "distanceKm": 4.2,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 35,
+      "tricycle": 25
+    },
+    "verified": false,
+    "source": "Sample Data",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-T-004",
+    "origin": "Tagum Overland Transport Integrated Terminal (TOTIT)",
+    "destination": "University of Mindanao - Tagum College (UM)",
+    "transportation": "tricycle",
+    "regularFare": 30,
+    "studentFare": 24,
+    "estimatedTimeMin": 15,
+    "estimatedTimeMax": 20,
+    "distanceKm": 4.2,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 35,
+      "tricycle": 25
+    },
+    "verified": false,
+    "source": "Field Survey",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-M-005",
+    "origin": "Tagum Public Market & Terminal",
+    "destination": "Robinsons Place Tagum",
+    "transportation": "motorcycle",
+    "regularFare": 30,
+    "studentFare": 24,
+    "estimatedTimeMin": 8,
+    "estimatedTimeMax": 12,
+    "distanceKm": 2.5,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 30,
+      "tricycle": 20
+    },
+    "verified": false,
+    "source": "Sample Data",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-T-005",
+    "origin": "Tagum Public Market & Terminal",
+    "destination": "Robinsons Place Tagum",
+    "transportation": "tricycle",
+    "regularFare": 20,
+    "studentFare": 16,
+    "estimatedTimeMin": 12,
+    "estimatedTimeMax": 18,
+    "distanceKm": 2.5,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 30,
+      "tricycle": 20
+    },
+    "verified": true,
+    "source": "Tagum Commuter Matrix",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-M-006",
+    "origin": "Tagum Public Market & Terminal",
+    "destination": "Tagum Doctors Hospital",
+    "transportation": "motorcycle",
+    "regularFare": 30,
+    "studentFare": 24,
+    "estimatedTimeMin": 7,
+    "estimatedTimeMax": 11,
+    "distanceKm": 2.2,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 25,
+      "tricycle": 15
+    },
+    "verified": false,
+    "source": "Field Survey",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-T-006",
+    "origin": "Tagum Public Market & Terminal",
+    "destination": "Tagum Doctors Hospital",
+    "transportation": "tricycle",
+    "regularFare": 20,
+    "studentFare": 16,
+    "estimatedTimeMin": 10,
+    "estimatedTimeMax": 15,
+    "distanceKm": 2.2,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 25,
+      "tricycle": 15
+    },
+    "verified": true,
+    "source": "Tagum Commuter Matrix",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-M-007",
+    "origin": "Rotary Park Tricycle Hub & Night Market",
+    "destination": "Tagum City Hall",
+    "transportation": "motorcycle",
+    "regularFare": 35,
+    "studentFare": 28,
+    "estimatedTimeMin": 9,
+    "estimatedTimeMax": 13,
+    "distanceKm": 4.0,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 30,
+      "tricycle": 20
+    },
+    "verified": false,
+    "source": "Sample Data",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-T-007",
+    "origin": "Rotary Park Tricycle Hub & Night Market",
+    "destination": "Tagum City Hall",
+    "transportation": "tricycle",
+    "regularFare": 25,
+    "studentFare": 20,
+    "estimatedTimeMin": 14,
+    "estimatedTimeMax": 18,
+    "distanceKm": 4.0,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 30,
+      "tricycle": 20
+    },
+    "verified": false,
+    "source": "Sample Data",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-M-008",
+    "origin": "Gaisano Grand Mall",
+    "destination": "University of Mindanao - Tagum College (UM)",
+    "transportation": "motorcycle",
+    "regularFare": 30,
+    "studentFare": 24,
+    "estimatedTimeMin": 8,
+    "estimatedTimeMax": 12,
+    "distanceKm": 3.0,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 25,
+      "tricycle": 15
+    },
+    "verified": false,
+    "source": "Sample Data",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-T-008",
+    "origin": "Gaisano Grand Mall",
+    "destination": "University of Mindanao - Tagum College (UM)",
+    "transportation": "tricycle",
+    "regularFare": 20,
+    "studentFare": 16,
+    "estimatedTimeMin": 12,
+    "estimatedTimeMax": 16,
+    "distanceKm": 3.0,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 25,
+      "tricycle": 15
+    },
+    "verified": true,
+    "source": "Student Commuter Association",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-M-009",
+    "origin": "Tagum Public Market & Terminal",
+    "destination": "Tagum City Energy Park / Freedom Park",
+    "transportation": "motorcycle",
+    "regularFare": 45,
+    "studentFare": 36,
+    "estimatedTimeMin": 12,
+    "estimatedTimeMax": 16,
+    "distanceKm": 6.0,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 40,
+      "tricycle": 30
+    },
+    "verified": false,
+    "source": "Field Survey",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-T-009",
+    "origin": "Tagum Public Market & Terminal",
+    "destination": "Tagum City Energy Park / Freedom Park",
+    "transportation": "tricycle",
+    "regularFare": 35,
+    "studentFare": 28,
+    "estimatedTimeMin": 18,
+    "estimatedTimeMax": 25,
+    "distanceKm": 6.0,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 40,
+      "tricycle": 30
+    },
+    "verified": false,
+    "source": "Field Survey",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-M-010",
+    "origin": "Tagum Public Market & Terminal",
+    "destination": "Barangay Mankilam Gym & Plaza",
+    "transportation": "motorcycle",
+    "regularFare": 35,
+    "studentFare": 28,
+    "estimatedTimeMin": 9,
+    "estimatedTimeMax": 13,
+    "distanceKm": 3.8,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 30,
+      "tricycle": 20
+    },
+    "verified": false,
+    "source": "Sample Data",
+    "lastVerified": "2026-08-28"
+  },
+  {
+    "routeId": "TAG-T-010",
+    "origin": "Tagum Public Market & Terminal",
+    "destination": "Barangay Mankilam Gym & Plaza",
+    "transportation": "tricycle",
+    "regularFare": 25,
+    "studentFare": 20,
+    "estimatedTimeMin": 14,
+    "estimatedTimeMax": 19,
+    "distanceKm": 3.8,
+    "motorcycle": {
+      "fuelEfficiencyKmPerLiter": 35,
+      "operatingCostPerKm": 2,
+      "profitMargin": 30
+    },
+    "tricycle": {
+      "fuelEfficiencyKmPerLiter": 20,
+      "operatingCostPerKm": 3,
+      "profitMargin": 30
+    },
+    "officialFare": {
+      "motorcycle": 30,
+      "tricycle": 20
+    },
+    "verified": false,
+    "source": "Sample Data",
+    "lastVerified": "2026-08-28"
+  }
+]
